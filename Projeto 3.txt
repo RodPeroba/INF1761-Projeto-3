@@ -1,0 +1,17 @@
+O objetivo desse trabalho é a implementação de uma cena 3D qualquer, a escolha do(s) aluno(s), com a implementação de algumas das técnicas de renderização e/ou animação descritas a seguir:
+
+    Implementação do algoritmo de reflexão planar usando stencil ou textura
+    Implementação do algoritmo para geração de sombras planares
+    Implementação do algoritmo shadow mapping para geração de sombras em superfícies curvas
+    Renderização de cena usando a técnica deferred sharing
+    Instanciação de objetos usando o tesselation shader
+    Instanciação de objetos usando o geometry shader
+    Instanciação da luminária com a implementação de uma animação adicional, além dos já implementados.
+    Carga e renderização de objetos importados de modeladores (.obj etc.)
+
+Trabalhos individuais devem implementar pelo menos duas técnicas; trabalhos em dupla devem implementar no mínimo três técnicas.
+
+O relatório deve apresentar as técnicas implementadas e analisar os resultados alcançados. Para trabalhos em dupla, o relatório deve descrever a participação de cada um dos alunos nas tarefas. Deve-se submeter também um vídeo curto ilustrando os resultados alcançados, além dos códigos fontes desenvolvidos (apenas os desenvolvidos pelo(s) aluno(s) para realização do projeto).
+
+Implementação do algoritmo de reflexão planar usando stencil ou textura
+Implementação do algoritmo para geração de sombras planares
